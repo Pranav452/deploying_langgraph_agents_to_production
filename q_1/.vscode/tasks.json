@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Extension",
+            "type": "shell",
+            "command": "npm run compile",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Extension",
+            "type": "shell",
+            "command": "code --extensionDevelopmentPath=${workspaceFolder}",
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Lint Code",
+            "type": "shell",
+            "command": "npm run lint",
+            "problemMatcher": [
+                "$tsc"
+            ]
+        }
+    ]
+}
